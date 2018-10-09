@@ -14,7 +14,7 @@ Smart functions for stream processing, fault-tolerance and Java Streams integrat
 Download the [latest version][latest-release] from [Maven Central][releases] or depend via Gradle:
 
 ```gradle
-compile 'io.littlesaints.gitlab:functional-streams:1.0.0'
+compile 'io.gitlab.littlesaints:functional-streams:1.0.0'
 ```
 
 Snapshot versions are available in [Sonatype's snapshots repository][snapshots].
